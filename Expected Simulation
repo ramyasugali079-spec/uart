@@ -1,0 +1,12 @@
+| Bit Type   | Value |
+| ---------- | ----- |
+| Start Bit  | 0     |
+| Data Bit 0 | 1     |
+| Data Bit 1 | 0     |
+| Data Bit 2 | 1     |
+| Data Bit 3 | 0     |
+| Data Bit 4 | 1     |
+| Data Bit 5 | 0     |
+| Data Bit 6 | 1     |
+| Data Bit 7 | 0     |
+| Stop Bit   | 1     |
